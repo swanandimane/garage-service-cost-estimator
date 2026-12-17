@@ -1,0 +1,160 @@
+{
+  "features": [
+    "kilometres",
+    "vehicle_age",
+    "brand_tier",
+    "car_model",
+    "service_type"
+  ],
+  "categorical_features": [
+    "brand_tier",
+    "car_model",
+    "service_type"
+  ],
+  "numeric_features": [
+    "kilometres",
+    "vehicle_age"
+  ],
+  "brand_catalogue": {
+    "Maruti Suzuki": {
+      "tier": "Budget",
+      "models": [
+        "Swift",
+        "Baleno",
+        "Ertiga",
+        "Brezza",
+        "Dzire",
+        "Wagon R",
+        "Alto K10",
+        "Fronx"
+      ]
+    },
+    "Hyundai": {
+      "tier": "Budget",
+      "models": [
+        "i10 Nios",
+        "i20",
+        "Aura",
+        "Venue",
+        "Creta",
+        "Verna",
+        "Exter",
+        "Alcazar"
+      ]
+    },
+    "Tata": {
+      "tier": "Budget",
+      "models": [
+        "Tiago",
+        "Tigor",
+        "Altroz",
+        "Punch",
+        "Nexon",
+        "Harrier",
+        "Safari",
+        "Curvv"
+      ]
+    },
+    "Kia": {
+      "tier": "Mid-range",
+      "models": [
+        "Sonet",
+        "Seltos",
+        "Carens",
+        "Carnival"
+      ]
+    },
+    "Toyota": {
+      "tier": "Mid-range",
+      "models": [
+        "Glanza",
+        "Urban Cruiser Taisor",
+        "Hyryder",
+        "Innova Crysta",
+        "Innova Hycross",
+        "Fortuner",
+        "Camry"
+      ]
+    },
+    "Honda": {
+      "tier": "Mid-range",
+      "models": [
+        "Amaze",
+        "City",
+        "Elevate"
+      ]
+    },
+    "Mahindra": {
+      "tier": "Premium",
+      "models": [
+        "XUV 3XO",
+        "Thar",
+        "Scorpio N",
+        "Scorpio Classic",
+        "XUV700",
+        "Bolero"
+      ]
+    },
+    "Volkswagen": {
+      "tier": "Premium",
+      "models": [
+        "Polo",
+        "Taigun",
+        "Virtus",
+        "Tiguan"
+      ]
+    },
+    "Skoda": {
+      "tier": "Premium",
+      "models": [
+        "Kushaq",
+        "Slavia",
+        "Kodiaq",
+        "Superb"
+      ]
+    },
+    "BMW": {
+      "tier": "Luxury",
+      "models": [
+        "2 Series",
+        "3 Series",
+        "5 Series",
+        "X1",
+        "X3",
+        "X5"
+      ]
+    },
+    "Mercedes-Benz": {
+      "tier": "Luxury",
+      "models": [
+        "A-Class",
+        "C-Class",
+        "E-Class",
+        "GLA",
+        "GLC",
+        "GLE"
+      ]
+    }
+  },
+  "service_types": [
+    "Oil Change",
+    "Regular / General Service",
+    "Major Service",
+    "Brake Inspection & Repair",
+    "AC Service",
+    "Engine Diagnostics",
+    "Battery Replacement",
+    "Tyre Replacement",
+    "Wheel Alignment & Balancing",
+    "Clutch Service",
+    "Suspension Repair",
+    "Coolant Replacement",
+    "Transmission Service",
+    "Full Vehicle Inspection"
+  ],
+  "test_mae_inr": 671.61,
+  "raw_rows": 570,
+  "clean_rows": 550,
+  "random_seed": 131,
+  "dataset_note": "Synthetic fictional data created for educational demonstration."
+}

@@ -1,0 +1,85 @@
+feature,coefficient
+service_type_Major Service,4089.5547140821823
+service_type_Clutch Service,3153.826390228147
+brand_tier_Luxury,2639.6619272053217
+service_type_Tyre Replacement,1947.3405422759024
+service_type_Suspension Repair,1491.8007884058968
+service_type_Battery Replacement,1043.6595647742854
+service_type_Transmission Service,849.3398061953543
+car_model_X5,803.5249266242242
+service_type_Brake Inspection & Repair,536.4603153450593
+car_model_Carens,536.0543108958828
+car_model_Fortuner,302.91480226715106
+car_model_GLA,286.7178576917558
+car_model_5 Series,282.08356074924797
+car_model_Tiguan,264.87763767369137
+car_model_E-Class,248.06604551425045
+car_model_3 Series,245.63643987374607
+car_model_C-Class,239.9816771659484
+car_model_Altroz,191.51432224214133
+car_model_Alto K10,177.9460904040701
+car_model_X1,175.87243819621335
+vehicle_age,157.3414488069007
+car_model_Hyryder,153.5740150389112
+car_model_GLE,150.4856386766417
+car_model_Urban Cruiser Taisor,129.5017821090432
+car_model_Wagon R,120.94413232914214
+car_model_i10 Nios,115.03258271133724
+car_model_Slavia,109.92766438729934
+car_model_GLC,106.54337953520114
+car_model_Glanza,85.76211776817559
+car_model_Scorpio Classic,85.56222437361177
+car_model_X3,85.25096901239394
+car_model_City,72.89322049772483
+car_model_Kodiaq,56.75117186880875
+car_model_Ertiga,51.54729631667383
+car_model_Curvv,46.336537892201264
+car_model_Innova Crysta,44.79608320697626
+car_model_Baleno,32.836377496316956
+car_model_2 Series,31.544846438364488
+car_model_Verna,22.327940687347187
+car_model_Kushaq,12.294117715145806
+car_model_Polo,11.77105722813349
+car_model_Elevate,7.634387538050158
+kilometres,0.01235925891278306
+car_model_Aura,-6.697808481595365
+car_model_Exter,-6.785897997048918
+car_model_Scorpio N,-10.851473129691692
+car_model_A-Class,-16.045852272663858
+car_model_i20,-16.40067771289756
+car_model_Brezza,-24.131277024797292
+car_model_Harrier,-28.89817602446557
+car_model_XUV 3XO,-44.810398795176674
+car_model_Tiago,-47.339791402100374
+car_model_Fronx,-66.33135455976819
+car_model_Virtus,-73.63875576551835
+car_model_Superb,-80.85531986977259
+car_model_Thar,-81.1542120114114
+car_model_Venue,-97.54022044408174
+car_model_Bolero,-110.03035413232811
+car_model_XUV700,-125.79468187039963
+car_model_Carnival,-145.16620950104388
+car_model_Dzire,-162.18095802073725
+car_model_Tigor,-173.19128219032035
+car_model_Creta,-183.71193036184334
+car_model_Nexon,-189.9840816425196
+brand_tier_Premium,-199.15352001744822
+car_model_Camry,-211.6345763672782
+car_model_Taigun,-213.2021976898404
+car_model_Safari,-276.2185902602514
+car_model_Innova Hycross,-298.11140019193004
+car_model_Seltos,-327.8622776926183
+car_model_Swift,-336.9848735493609
+car_model_Sonet,-389.0371604788055
+car_model_Punch,-406.9462896053556
+service_type_AC Service,-449.3439682059545
+car_model_Alcazar,-475.7524514508914
+car_model_Amaze,-661.21712162931
+brand_tier_Mid-range,-699.898026539072
+service_type_Wheel Alignment & Balancing,-1486.7517137447776
+brand_tier_Budget,-1740.6103806488036
+service_type_Regular / General Service,-1910.8383557065329
+service_type_Coolant Replacement,-1940.086665309739
+service_type_Engine Diagnostics,-1971.4196743405857
+service_type_Full Vehicle Inspection,-2166.3311568874515
+service_type_Oil Change,-3187.2105871117856

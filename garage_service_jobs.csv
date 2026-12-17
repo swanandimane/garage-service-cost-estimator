@@ -1,0 +1,551 @@
+job_card_id,kilometres,vehicle_age,brand,car_model,brand_tier,service_type,bill_inr
+JC0001,58500,10,Honda,City,Mid-range,Engine Diagnostics,5700
+JC0002,168000,16,Kia,Sonet,Mid-range,Coolant Replacement,7850
+JC0003,85000,15,Tata,Harrier,Budget,Clutch Service,11500
+JC0004,155500,3,Hyundai,Verna,Budget,Battery Replacement,8950
+JC0005,131500,2,Tata,Curvv,Budget,AC Service,6400
+JC0006,86500,1,Volkswagen,Taigun,Premium,Tyre Replacement,10700
+JC0007,150500,6,Skoda,Superb,Premium,Suspension Repair,12350
+JC0008,154500,2,Tata,Safari,Budget,Battery Replacement,8600
+JC0009,22500,1,Toyota,Innova Hycross,Mid-range,Coolant Replacement,3650
+JC0010,57500,7,BMW,X1,Luxury,Regular / General Service,10850
+JC0011,31000,8,Volkswagen,Tiguan,Premium,Engine Diagnostics,6650
+JC0012,93000,3,Honda,Amaze,Mid-range,Engine Diagnostics,5100
+JC0013,126000,3,Toyota,Innova Crysta,Mid-range,Brake Inspection & Repair,8900
+JC0014,140000,9,Mahindra,Scorpio Classic,Premium,AC Service,9950
+JC0015,53500,3,Honda,City,Mid-range,Engine Diagnostics,5000
+JC0016,179000,11,Maruti Suzuki,Wagon R,Budget,Brake Inspection & Repair,9200
+JC0017,144500,12,Hyundai,Alcazar,Budget,Full Vehicle Inspection,5650
+JC0018,153500,10,Mercedes-Benz,E-Class,Luxury,Oil Change,10250
+JC0019,97000,6,Skoda,Slavia,Premium,Suspension Repair,11500
+JC0020,110500,5,Skoda,Superb,Premium,Wheel Alignment & Balancing,5600
+JC0021,150000,13,Honda,Amaze,Mid-range,Oil Change,6450
+JC0022,155000,2,Toyota,Fortuner,Mid-range,Full Vehicle Inspection,4300
+JC0023,10000,11,Kia,Seltos,Mid-range,Brake Inspection & Repair,8350
+JC0024,18500,6,Honda,Elevate,Mid-range,Regular / General Service,6150
+JC0025,178000,13,Toyota,Hyryder,Mid-range,Transmission Service,11700
+JC0026,159500,14,Kia,Seltos,Mid-range,Oil Change,7050
+JC0027,60000,13,Mahindra,Scorpio N,Premium,AC Service,9500
+JC0028,40500,6,Kia,Carnival,Mid-range,Engine Diagnostics,5050
+JC0029,66500,3,Mercedes-Benz,GLE,Luxury,Full Vehicle Inspection,6750
+JC0030,175000,11,Tata,Nexon,Budget,Suspension Repair,11300
+JC0031,60000,9,Mercedes-Benz,GLA,Luxury,Battery Replacement,13700
+JC0032,129000,11,BMW,X3,Luxury,Oil Change,10200
+JC0033,32000,1,Mercedes-Benz,GLC,Luxury,Regular / General Service,9000
+JC0034,48000,8,Honda,Elevate,Mid-range,Major Service,11350
+JC0035,106500,14,Honda,Amaze,Mid-range,Full Vehicle Inspection,5000
+JC0036,147000,7,Hyundai,Alcazar,Budget,Engine Diagnostics,5500
+JC0037,155500,7,Honda,Elevate,Mid-range,Coolant Replacement,6100
+JC0038,116000,12,Mahindra,Bolero,Premium,Oil Change,7600
+JC0039,45000,5,Skoda,Slavia,Premium,Regular / General Service,6600
+JC0040,107000,10,BMW,X1,Luxury,Battery Replacement,13800
+JC0041,75000,9,Maruti Suzuki,Ertiga,Budget,Major Service,10800
+JC0042,107500,8,Skoda,Slavia,Premium,Wheel Alignment & Balancing,6000
+JC0043,76500,9,BMW,5 Series,Luxury,Regular / General Service,10600
+JC0044,98500,5,Hyundai,i20,Budget,Clutch Service,10800
+JC0045,136000,9,Hyundai,Aura,Budget,Oil Change,5250
+JC0046,156500,15,Mercedes-Benz,A-Class,Luxury,Wheel Alignment & Balancing,10600
+JC0047,114500,15,Toyota,Innova Crysta,Mid-range,Brake Inspection & Repair,10450
+JC0048,20500,6,Volkswagen,Taigun,Premium,AC Service,7850
+JC0049,105500,12,Maruti Suzuki,Brezza,Budget,Clutch Service,12100
+JC0050,24000,11,Tata,Tiago,Budget,Clutch Service,11100
+JC0051,176000,13,Toyota,Urban Cruiser Taisor,Mid-range,Major Service,13550
+JC0052,82000,6,Maruti Suzuki,Wagon R,Budget,Major Service,10900
+JC0053,34000,9,Tata,Punch,Budget,Coolant Replacement,4400
+JC0054,15500,9,Toyota,Innova Crysta,Mid-range,Clutch Service,11350
+JC0055,146500,5,BMW,X3,Luxury,Engine Diagnostics,9050
+JC0056,172500,10,Kia,Carens,Mid-range,Wheel Alignment & Balancing,6350
+JC0057,129000,6,Kia,Seltos,Mid-range,Major Service,11950
+JC0058,111000,11,BMW,X3,Luxury,AC Service,11250
+JC0059,105500,11,Hyundai,Alcazar,Budget,Regular / General Service,6750
+JC0060,10000,6,Honda,Elevate,Mid-range,Wheel Alignment & Balancing,3950
+JC0061,44000,2,Mercedes-Benz,C-Class,Luxury,Oil Change,7900
+JC0062,72500,12,BMW,X3,Luxury,Regular / General Service,11550
+JC0063,152000,4,Mahindra,Scorpio Classic,Premium,Brake Inspection & Repair,10200
+JC0064,135500,11,Hyundai,Alcazar,Budget,Oil Change,5800
+JC0065,27000,8,Mahindra,Scorpio N,Premium,Engine Diagnostics,6800
+JC0066,153500,10,BMW,X1,Luxury,Transmission Service,14950
+JC0067,148500,13,Hyundai,Verna,Budget,Regular / General Service,7850
+JC0068,46500,9,BMW,2 Series,Luxury,AC Service,10400
+JC0069,60000,5,Tata,Nexon,Budget,Regular / General Service,5050
+JC0070,133000,12,Maruti Suzuki,Alto K10,Budget,Suspension Repair,11350
+JC0071,113500,15,Tata,Curvv,Budget,Wheel Alignment & Balancing,6300
+JC0072,133500,5,Toyota,Fortuner,Mid-range,Clutch Service,11700
+JC0073,146500,12,BMW,2 Series,Luxury,AC Service,12900
+JC0074,61500,7,Toyota,Innova Crysta,Mid-range,Major Service,11950
+JC0075,120500,9,Volkswagen,Taigun,Premium,AC Service,9300
+JC0076,95500,2,Maruti Suzuki,Dzire,Budget,Oil Change,3400
+JC0077,154500,14,Mercedes-Benz,GLC,Luxury,Major Service,17200
+JC0078,5000,11,BMW,X5,Luxury,Major Service,15850
+JC0079,88000,12,BMW,5 Series,Luxury,Regular / General Service,10800
+JC0080,64000,4,Skoda,Slavia,Premium,Regular / General Service,7400
+JC0081,102500,16,Mercedes-Benz,C-Class,Luxury,Engine Diagnostics,10950
+JC0082,147500,7,Tata,Altroz,Budget,Transmission Service,9600
+JC0083,99500,7,Mercedes-Benz,GLE,Luxury,Oil Change,8150
+JC0084,44500,9,Kia,Carens,Mid-range,Suspension Repair,10350
+JC0085,90500,3,Mahindra,Thar,Premium,Major Service,12700
+JC0086,59500,8,Honda,City,Mid-range,Transmission Service,9200
+JC0087,33000,5,Mahindra,Thar,Premium,AC Service,7500
+JC0088,168000,4,Toyota,Fortuner,Mid-range,Clutch Service,11750
+JC0089,22500,10,Hyundai,Alcazar,Budget,Regular / General Service,5750
+JC0090,6500,14,Volkswagen,Polo,Premium,Major Service,13450
+JC0091,39000,6,Hyundai,Exter,Budget,Engine Diagnostics,3350
+JC0092,24000,7,Tata,Punch,Budget,Full Vehicle Inspection,2400
+JC0093,140000,13,Skoda,Superb,Premium,Suspension Repair,13100
+JC0094,176500,10,Skoda,Slavia,Premium,Coolant Replacement,7800
+JC0095,43500,13,Hyundai,Verna,Budget,Regular / General Service,6500
+JC0096,114000,10,Hyundai,Verna,Budget,Tyre Replacement,10850
+JC0097,162500,12,Tata,Safari,Budget,Engine Diagnostics,6850
+JC0098,124000,5,Skoda,Superb,Premium,Full Vehicle Inspection,6250
+JC0099,8500,11,Hyundai,i10 Nios,Budget,Clutch Service,10850
+JC0100,179500,3,Hyundai,Aura,Budget,Regular / General Service,6100
+JC0101,127000,10,Hyundai,Alcazar,Budget,AC Service,8100
+JC0102,157500,14,Tata,Punch,Budget,Oil Change,6500
+JC0103,178500,14,Skoda,Slavia,Premium,Tyre Replacement,13750
+JC0104,58000,3,Mahindra,XUV700,Premium,Coolant Replacement,6150
+JC0105,113500,14,Mahindra,Thar,Premium,Engine Diagnostics,8450
+JC0106,124000,15,Skoda,Kodiaq,Premium,Wheel Alignment & Balancing,8350
+JC0107,42000,1,Kia,Seltos,Mid-range,Full Vehicle Inspection,3000
+JC0108,11000,14,Mercedes-Benz,E-Class,Luxury,Wheel Alignment & Balancing,9500
+JC0109,176500,11,Honda,City,Mid-range,Tyre Replacement,12500
+JC0110,56500,16,Maruti Suzuki,Dzire,Budget,Major Service,12050
+JC0111,88500,8,Mercedes-Benz,GLC,Luxury,Wheel Alignment & Balancing,8950
+JC0112,133000,15,Honda,City,Mid-range,Transmission Service,12800
+JC0113,36000,13,Tata,Safari,Budget,Oil Change,4950
+JC0114,150500,7,Hyundai,Creta,Budget,Oil Change,5100
+JC0115,78000,5,Mahindra,Scorpio Classic,Premium,Suspension Repair,11000
+JC0116,20500,2,Kia,Sonet,Mid-range,AC Service,6350
+JC0117,6000,5,Mercedes-Benz,C-Class,Luxury,AC Service,9950
+JC0118,37500,13,Mahindra,Thar,Premium,Regular / General Service,8450
+JC0119,80000,13,Skoda,Kushaq,Premium,Tyre Replacement,13000
+JC0120,28000,8,Volkswagen,Tiguan,Premium,Engine Diagnostics,6450
+JC0121,121500,1,Toyota,Fortuner,Mid-range,Transmission Service,8950
+JC0122,73500,13,Toyota,Innova Crysta,Mid-range,Regular / General Service,7500
+JC0123,6000,1,Tata,Altroz,Budget,Tyre Replacement,8300
+JC0124,50500,3,BMW,3 Series,Luxury,AC Service,10300
+JC0125,42000,3,Hyundai,Exter,Budget,Tyre Replacement,9200
+JC0126,117000,11,BMW,X5,Luxury,Brake Inspection & Repair,13550
+JC0127,100000,1,Toyota,Hyryder,Mid-range,Battery Replacement,8450
+JC0128,80500,16,Mahindra,Scorpio Classic,Premium,Regular / General Service,9250
+JC0129,72000,11,Kia,Seltos,Mid-range,Oil Change,5150
+JC0130,100000,13,Mahindra,XUV 3XO,Premium,Tyre Replacement,12900
+JC0131,145000,2,BMW,X5,Luxury,AC Service,11350
+JC0132,33500,11,Tata,Safari,Budget,Full Vehicle Inspection,4400
+JC0133,46500,10,Volkswagen,Tiguan,Premium,Major Service,13350
+JC0134,40000,15,Skoda,Superb,Premium,Suspension Repair,11750
+JC0135,52000,13,Volkswagen,Polo,Premium,Battery Replacement,11450
+JC0136,39000,8,Maruti Suzuki,Brezza,Budget,Major Service,10500
+JC0137,32000,6,Kia,Carens,Mid-range,Suspension Repair,9150
+JC0138,24000,6,Skoda,Kushaq,Premium,Engine Diagnostics,6350
+JC0139,156000,6,Tata,Altroz,Budget,Regular / General Service,7050
+JC0140,35000,7,Hyundai,i10 Nios,Budget,Tyre Replacement,9300
+JC0141,159000,6,BMW,2 Series,Luxury,Wheel Alignment & Balancing,9450
+JC0142,13000,12,Kia,Sonet,Mid-range,Oil Change,5000
+JC0143,47500,6,Skoda,Superb,Premium,Regular / General Service,7400
+JC0144,44500,4,Kia,Carnival,Mid-range,Engine Diagnostics,5100
+JC0145,117000,6,Mahindra,Thar,Premium,Regular / General Service,7700
+JC0146,12000,3,Mahindra,Scorpio N,Premium,Clutch Service,10800
+JC0147,84000,8,Mahindra,XUV 3XO,Premium,Brake Inspection & Repair,10000
+JC0148,160000,12,Mercedes-Benz,C-Class,Luxury,Regular / General Service,12000
+JC0149,43000,2,Tata,Safari,Budget,Oil Change,3250
+JC0150,126000,1,Tata,Punch,Budget,Brake Inspection & Repair,7000
+JC0151,54000,4,Mercedes-Benz,GLE,Luxury,Coolant Replacement,7650
+JC0152,120500,3,Tata,Curvv,Budget,Engine Diagnostics,4400
+JC0153,124500,11,Skoda,Slavia,Premium,Oil Change,6700
+JC0154,110500,15,Toyota,Camry,Mid-range,Oil Change,6400
+JC0155,134000,9,Toyota,Innova Hycross,Mid-range,Coolant Replacement,6300
+JC0156,32500,9,Kia,Carens,Mid-range,Battery Replacement,9450
+JC0157,127500,14,Volkswagen,Polo,Premium,Clutch Service,13900
+JC0158,177500,9,Honda,Elevate,Mid-range,Major Service,13000
+JC0159,119000,1,Skoda,Kushaq,Premium,Regular / General Service,6850
+JC0160,47500,3,BMW,X5,Luxury,Tyre Replacement,13350
+JC0161,7500,11,Honda,Amaze,Mid-range,Brake Inspection & Repair,7850
+JC0162,134000,10,Honda,City,Mid-range,Tyre Replacement,11950
+JC0163,90500,9,Toyota,Innova Hycross,Mid-range,Regular / General Service,7400
+JC0164,59500,14,Kia,Seltos,Mid-range,AC Service,8100
+JC0165,93000,4,Honda,Elevate,Mid-range,Wheel Alignment & Balancing,5400
+JC0166,158000,1,BMW,X3,Luxury,Oil Change,8050
+JC0167,24500,1,Kia,Carnival,Mid-range,Brake Inspection & Repair,7450
+JC0168,42000,6,Mahindra,XUV 3XO,Premium,Brake Inspection & Repair,8900
+JC0169,165500,13,Volkswagen,Polo,Premium,Oil Change,8000
+JC0170,58000,1,Hyundai,Exter,Budget,Brake Inspection & Repair,6650
+JC0171,54000,7,BMW,2 Series,Luxury,Suspension Repair,13200
+JC0172,16500,2,Toyota,Camry,Mid-range,Suspension Repair,9000
+JC0173,98500,15,Mahindra,Thar,Premium,Transmission Service,12400
+JC0174,83000,4,BMW,3 Series,Luxury,Battery Replacement,12900
+JC0175,95500,3,Mercedes-Benz,C-Class,Luxury,Brake Inspection & Repair,11800
+JC0176,24500,4,BMW,X3,Luxury,Oil Change,7350
+JC0177,36500,8,Maruti Suzuki,Swift,Budget,Transmission Service,7850
+JC0178,55000,9,Tata,Nexon,Budget,Major Service,10900
+JC0179,79000,12,Tata,Harrier,Budget,Suspension Repair,10750
+JC0180,114500,2,Kia,Carens,Mid-range,Battery Replacement,8300
+JC0181,91000,2,Mahindra,Bolero,Premium,AC Service,8200
+JC0182,174000,13,Volkswagen,Polo,Premium,Battery Replacement,11650
+JC0183,151000,13,Toyota,Urban Cruiser Taisor,Mid-range,Regular / General Service,8150
+JC0184,94500,15,Hyundai,Exter,Budget,Clutch Service,11750
+JC0185,51000,11,Volkswagen,Taigun,Premium,Regular / General Service,8150
+JC0186,101500,13,Tata,Safari,Budget,Brake Inspection & Repair,9200
+JC0187,29500,3,Honda,Elevate,Mid-range,Suspension Repair,8700
+JC0188,11000,6,Kia,Seltos,Mid-range,Coolant Replacement,4300
+JC0189,152500,3,Volkswagen,Tiguan,Premium,Tyre Replacement,12500
+JC0190,175000,8,Skoda,Kodiaq,Premium,Major Service,14650
+JC0191,58000,5,Honda,Elevate,Mid-range,Major Service,11100
+JC0192,121000,4,Toyota,Camry,Mid-range,Coolant Replacement,5350
+JC0193,147500,11,Tata,Tiago,Budget,Major Service,12150
+JC0194,149000,3,Mahindra,Bolero,Premium,Full Vehicle Inspection,5550
+JC0195,46000,6,Honda,City,Mid-range,Full Vehicle Inspection,4050
+JC0196,120500,2,Hyundai,Aura,Budget,Major Service,10400
+JC0197,161500,1,Skoda,Slavia,Premium,Battery Replacement,10400
+JC0198,121000,1,Mahindra,Thar,Premium,Battery Replacement,9250
+JC0199,60000,6,BMW,2 Series,Luxury,Wheel Alignment & Balancing,7850
+JC0200,63000,1,Volkswagen,Virtus,Premium,Suspension Repair,10250
+JC0201,122000,13,Mahindra,Thar,Premium,Full Vehicle Inspection,6850
+JC0202,148500,6,Mahindra,Bolero,Premium,Oil Change,6800
+JC0203,117500,3,Toyota,Innova Crysta,Mid-range,Oil Change,5100
+JC0204,100000,12,Toyota,Innova Crysta,Mid-range,Brake Inspection & Repair,9750
+JC0205,86500,12,Toyota,Hyryder,Mid-range,Clutch Service,12650
+JC0206,137000,14,Honda,Elevate,Mid-range,Engine Diagnostics,7400
+JC0207,168000,6,Honda,City,Mid-range,Coolant Replacement,6450
+JC0208,101500,12,Skoda,Slavia,Premium,Transmission Service,12300
+JC0209,117000,9,Honda,City,Mid-range,Suspension Repair,10300
+JC0210,139500,2,Mahindra,XUV700,Premium,Oil Change,5400
+JC0211,39500,13,Kia,Seltos,Mid-range,Clutch Service,12650
+JC0212,128500,14,Volkswagen,Polo,Premium,AC Service,9950
+JC0213,42500,10,Honda,Amaze,Mid-range,Brake Inspection & Repair,8300
+JC0214,36500,15,Kia,Seltos,Mid-range,Coolant Replacement,5150
+JC0215,52000,15,Honda,Amaze,Mid-range,Major Service,12450
+JC0216,37000,5,Mercedes-Benz,A-Class,Luxury,Full Vehicle Inspection,7200
+JC0217,106500,14,Skoda,Kodiaq,Premium,Regular / General Service,8950
+JC0218,20000,2,Hyundai,Aura,Budget,Suspension Repair,7300
+JC0219,9500,7,Mahindra,XUV700,Premium,Battery Replacement,10100
+JC0220,110000,14,Hyundai,i20,Budget,Suspension Repair,11300
+JC0221,179500,6,Kia,Seltos,Mid-range,AC Service,8450
+JC0222,21000,8,Toyota,Camry,Mid-range,AC Service,6900
+JC0223,132500,16,BMW,2 Series,Luxury,Regular / General Service,12100
+JC0224,45500,15,Honda,City,Mid-range,Clutch Service,12400
+JC0225,178000,11,Honda,Amaze,Mid-range,Regular / General Service,8350
+JC0226,79500,12,BMW,3 Series,Luxury,Wheel Alignment & Balancing,9900
+JC0227,145000,4,Honda,Amaze,Mid-range,Regular / General Service,6600
+JC0228,159000,4,Volkswagen,Polo,Premium,Oil Change,6750
+JC0229,90000,5,Toyota,Hyryder,Mid-range,Suspension Repair,10950
+JC0230,49500,9,Kia,Carnival,Mid-range,Suspension Repair,10350
+JC0231,97500,5,Skoda,Kodiaq,Premium,Regular / General Service,7300
+JC0232,171000,9,Maruti Suzuki,Brezza,Budget,Oil Change,5950
+JC0233,120000,4,Volkswagen,Polo,Premium,Full Vehicle Inspection,5400
+JC0234,39000,10,Skoda,Kodiaq,Premium,AC Service,8300
+JC0235,135500,13,Hyundai,Aura,Budget,Transmission Service,10750
+JC0236,39500,5,Skoda,Slavia,Premium,AC Service,6800
+JC0237,62500,4,Toyota,Hyryder,Mid-range,Major Service,10650
+JC0238,148500,6,Skoda,Superb,Premium,Clutch Service,12900
+JC0239,5500,10,Mercedes-Benz,GLC,Luxury,Full Vehicle Inspection,8450
+JC0240,161000,16,Kia,Sonet,Mid-range,Clutch Service,13500
+JC0241,142500,16,Skoda,Kodiaq,Premium,Major Service,16100
+JC0242,145000,14,Maruti Suzuki,Swift,Budget,Battery Replacement,9550
+JC0243,26500,8,Kia,Sonet,Mid-range,Major Service,11550
+JC0244,5500,16,Mercedes-Benz,A-Class,Luxury,Coolant Replacement,9200
+JC0245,129500,6,Honda,City,Mid-range,Oil Change,5450
+JC0246,142500,2,Mahindra,XUV 3XO,Premium,Major Service,12250
+JC0247,93500,9,Skoda,Slavia,Premium,Tyre Replacement,12500
+JC0248,144000,5,Skoda,Kushaq,Premium,Oil Change,6200
+JC0249,91000,11,Kia,Seltos,Mid-range,Clutch Service,12050
+JC0250,120500,11,Hyundai,Aura,Budget,AC Service,7900
+JC0251,133500,8,Hyundai,Aura,Budget,Major Service,11750
+JC0252,159000,15,Toyota,Fortuner,Mid-range,Brake Inspection & Repair,10650
+JC0253,10500,10,Mercedes-Benz,GLE,Luxury,Clutch Service,15150
+JC0254,143500,11,BMW,X5,Luxury,Tyre Replacement,14950
+JC0255,141500,5,Mahindra,Scorpio N,Premium,Coolant Replacement,7300
+JC0256,33000,12,BMW,X5,Luxury,Major Service,15850
+JC0257,16500,2,Mercedes-Benz,GLC,Luxury,Regular / General Service,8850
+JC0258,38000,4,Kia,Sonet,Mid-range,Major Service,10150
+JC0259,103000,2,Maruti Suzuki,Wagon R,Budget,Major Service,9950
+JC0260,153000,5,Mahindra,XUV 3XO,Premium,Engine Diagnostics,6950
+JC0261,85500,3,Kia,Carnival,Mid-range,Regular / General Service,6800
+JC0262,33500,13,Maruti Suzuki,Fronx,Budget,AC Service,6950
+JC0263,114500,13,Toyota,Hyryder,Mid-range,Clutch Service,12700
+JC0264,17500,16,Volkswagen,Virtus,Premium,Oil Change,6750
+JC0265,109000,5,Honda,City,Mid-range,Clutch Service,11850
+JC0266,108000,14,Toyota,Glanza,Mid-range,Battery Replacement,10100
+JC0267,85500,8,Honda,Amaze,Mid-range,Full Vehicle Inspection,4600
+JC0268,102000,14,Mercedes-Benz,C-Class,Luxury,Major Service,17200
+JC0269,172500,6,Volkswagen,Tiguan,Premium,AC Service,9600
+JC0270,57500,2,Tata,Safari,Budget,AC Service,5750
+JC0271,94500,3,Tata,Tigor,Budget,Engine Diagnostics,4350
+JC0272,27500,7,Skoda,Kodiaq,Premium,Wheel Alignment & Balancing,5400
+JC0273,69500,1,Volkswagen,Tiguan,Premium,Regular / General Service,6900
+JC0274,151500,11,Kia,Carnival,Mid-range,Wheel Alignment & Balancing,6450
+JC0275,160000,5,Maruti Suzuki,Brezza,Budget,Tyre Replacement,10850
+JC0276,115000,2,Hyundai,Venue,Budget,Full Vehicle Inspection,3700
+JC0277,51000,2,Mahindra,XUV700,Premium,Clutch Service,10900
+JC0278,168500,12,Honda,Amaze,Mid-range,Regular / General Service,8500
+JC0279,35000,1,Toyota,Urban Cruiser Taisor,Mid-range,Oil Change,3400
+JC0280,119000,3,Honda,Amaze,Mid-range,Brake Inspection & Repair,7450
+JC0281,60500,4,Mercedes-Benz,GLE,Luxury,AC Service,11050
+JC0282,150500,13,BMW,2 Series,Luxury,Wheel Alignment & Balancing,10150
+JC0283,18000,2,Kia,Carens,Mid-range,Major Service,10950
+JC0284,14500,7,Mercedes-Benz,E-Class,Luxury,Tyre Replacement,13350
+JC0285,172000,4,Mercedes-Benz,E-Class,Luxury,Battery Replacement,13450
+JC0286,132500,6,BMW,X1,Luxury,Coolant Replacement,9050
+JC0287,136000,1,Honda,Amaze,Mid-range,Tyre Replacement,10700
+JC0288,101000,6,Skoda,Kodiaq,Premium,Clutch Service,13100
+JC0289,174000,10,Mercedes-Benz,C-Class,Luxury,Tyre Replacement,16100
+JC0290,149500,16,BMW,X3,Luxury,Brake Inspection & Repair,14050
+JC0291,44000,9,Mercedes-Benz,GLA,Luxury,Coolant Replacement,9250
+JC0292,165000,2,Volkswagen,Polo,Premium,Oil Change,6300
+JC0293,71500,12,Mercedes-Benz,A-Class,Luxury,Wheel Alignment & Balancing,9600
+JC0294,172000,3,Volkswagen,Virtus,Premium,Coolant Replacement,7200
+JC0295,172000,16,Skoda,Kushaq,Premium,Transmission Service,13100
+JC0296,43500,5,Maruti Suzuki,Dzire,Budget,AC Service,5900
+JC0297,134000,6,Maruti Suzuki,Wagon R,Budget,AC Service,7900
+JC0298,56500,14,Volkswagen,Virtus,Premium,Battery Replacement,10750
+JC0299,43500,11,Maruti Suzuki,Brezza,Budget,Full Vehicle Inspection,4300
+JC0300,138500,10,Maruti Suzuki,Alto K10,Budget,Battery Replacement,9250
+JC0301,53500,10,Tata,Tiago,Budget,Coolant Replacement,4750
+JC0302,102000,6,Hyundai,Alcazar,Budget,Suspension Repair,9100
+JC0303,47000,5,Hyundai,Aura,Budget,Regular / General Service,4850
+JC0304,41500,6,Maruti Suzuki,Brezza,Budget,Battery Replacement,8350
+JC0305,171500,2,Kia,Carens,Mid-range,Clutch Service,12250
+JC0306,107500,8,Volkswagen,Polo,Premium,Brake Inspection & Repair,10300
+JC0307,31500,16,Mercedes-Benz,GLA,Luxury,Oil Change,10150
+JC0308,37500,8,Maruti Suzuki,Dzire,Budget,Brake Inspection & Repair,7000
+JC0309,172000,4,Kia,Carens,Mid-range,Tyre Replacement,11450
+JC0310,94500,5,Skoda,Kushaq,Premium,Battery Replacement,9350
+JC0311,7500,11,Tata,Harrier,Budget,Oil Change,3900
+JC0312,117500,13,BMW,X5,Luxury,Brake Inspection & Repair,14000
+JC0313,56000,3,Honda,Amaze,Mid-range,Major Service,10400
+JC0314,82500,8,Skoda,Superb,Premium,Full Vehicle Inspection,6250
+JC0315,136000,8,Hyundai,Alcazar,Budget,Coolant Replacement,6250
+JC0316,154000,2,Toyota,Camry,Mid-range,Wheel Alignment & Balancing,5050
+JC0317,58500,5,BMW,X5,Luxury,Brake Inspection & Repair,11600
+JC0318,116500,10,Tata,Altroz,Budget,Clutch Service,12200
+JC0319,15500,14,Kia,Sonet,Mid-range,Coolant Replacement,5300
+JC0320,178000,13,Skoda,Kushaq,Premium,Oil Change,7650
+JC0321,157500,10,Volkswagen,Tiguan,Premium,Regular / General Service,8850
+JC0322,20500,7,Mahindra,Thar,Premium,Clutch Service,11650
+JC0323,16000,4,Mercedes-Benz,C-Class,Luxury,Regular / General Service,9100
+JC0324,125000,11,Maruti Suzuki,Alto K10,Budget,Tyre Replacement,10500
+JC0325,36500,11,BMW,3 Series,Luxury,AC Service,10950
+JC0326,75500,1,Maruti Suzuki,Swift,Budget,Regular / General Service,4250
+JC0327,104500,10,Toyota,Innova Crysta,Mid-range,Engine Diagnostics,6200
+JC0328,97500,1,BMW,5 Series,Luxury,Brake Inspection & Repair,11300
+JC0329,5000,6,Mercedes-Benz,C-Class,Luxury,Oil Change,7800
+JC0330,113000,10,Volkswagen,Taigun,Premium,Regular / General Service,8100
+JC0331,138500,7,Hyundai,i10 Nios,Budget,Regular / General Service,6850
+JC0332,86000,16,Toyota,Fortuner,Mid-range,Clutch Service,12700
+JC0333,173000,6,Tata,Altroz,Budget,Battery Replacement,9000
+JC0334,128500,13,Maruti Suzuki,Swift,Budget,Suspension Repair,11000
+JC0335,9000,16,Kia,Carnival,Mid-range,Brake Inspection & Repair,9450
+JC0336,142000,10,Mahindra,XUV 3XO,Premium,AC Service,9400
+JC0337,23500,16,Honda,City,Mid-range,Coolant Replacement,6350
+JC0338,87500,5,Kia,Sonet,Mid-range,Major Service,11450
+JC0339,147500,12,Tata,Nexon,Budget,Transmission Service,9450
+JC0340,13500,6,Volkswagen,Taigun,Premium,Full Vehicle Inspection,4900
+JC0341,149000,5,Tata,Nexon,Budget,Regular / General Service,6050
+JC0342,60000,5,Volkswagen,Virtus,Premium,Full Vehicle Inspection,6100
+JC0343,65500,8,Maruti Suzuki,Brezza,Budget,Brake Inspection & Repair,8050
+JC0344,10500,16,Skoda,Superb,Premium,Engine Diagnostics,6800
+JC0345,74500,6,Mercedes-Benz,GLC,Luxury,Regular / General Service,10100
+JC0346,49500,9,Kia,Carnival,Mid-range,Coolant Replacement,5700
+JC0347,96500,15,Toyota,Hyryder,Mid-range,Coolant Replacement,6750
+JC0348,112500,8,Honda,City,Mid-range,Wheel Alignment & Balancing,5400
+JC0349,17500,7,Skoda,Slavia,Premium,Regular / General Service,7200
+JC0350,79500,4,Kia,Carnival,Mid-range,Brake Inspection & Repair,8050
+JC0351,30500,12,Kia,Sonet,Mid-range,Major Service,12050
+JC0352,139000,8,BMW,X3,Luxury,Brake Inspection & Repair,12850
+JC0353,97500,14,Skoda,Superb,Premium,Oil Change,7200
+JC0354,46000,12,Honda,Amaze,Mid-range,Wheel Alignment & Balancing,4900
+JC0355,29000,5,Toyota,Camry,Mid-range,Coolant Replacement,4450
+JC0356,160500,5,Toyota,Hyryder,Mid-range,Transmission Service,9600
+JC0357,127000,10,Kia,Seltos,Mid-range,Major Service,12950
+JC0358,134500,16,Honda,Amaze,Mid-range,Regular / General Service,8450
+JC0359,61500,15,Hyundai,Creta,Budget,Regular / General Service,7100
+JC0360,103000,7,Toyota,Innova Hycross,Mid-range,Regular / General Service,7200
+JC0361,111500,14,Maruti Suzuki,Fronx,Budget,AC Service,7950
+JC0362,12000,9,Maruti Suzuki,Fronx,Budget,Regular / General Service,5600
+JC0363,32000,7,Hyundai,i10 Nios,Budget,AC Service,5200
+JC0364,163500,8,Mahindra,XUV 3XO,Premium,Wheel Alignment & Balancing,7550
+JC0365,54500,4,Tata,Nexon,Budget,Regular / General Service,4950
+JC0366,175500,1,Mercedes-Benz,A-Class,Luxury,Major Service,15850
+JC0367,25500,13,Volkswagen,Virtus,Premium,Oil Change,5950
+JC0368,109500,1,Tata,Curvv,Budget,Battery Replacement,8400
+JC0369,29000,10,Honda,Amaze,Mid-range,AC Service,7550
+JC0370,79000,13,Tata,Harrier,Budget,Suspension Repair,10300
+JC0371,32000,4,Tata,Tiago,Budget,Full Vehicle Inspection,2850
+JC0372,73500,8,Honda,Elevate,Mid-range,Clutch Service,11000
+JC0373,79000,16,Honda,Elevate,Mid-range,AC Service,9150
+JC0374,13500,14,Volkswagen,Tiguan,Premium,Major Service,13350
+JC0375,154500,12,Maruti Suzuki,Brezza,Budget,Battery Replacement,10050
+JC0376,142500,7,Tata,Tigor,Budget,Regular / General Service,6750
+JC0377,80500,16,Toyota,Camry,Mid-range,Engine Diagnostics,7000
+JC0378,155000,16,Tata,Altroz,Budget,Brake Inspection & Repair,10250
+JC0379,32500,16,Mahindra,Bolero,Premium,Engine Diagnostics,8300
+JC0380,152500,11,Mercedes-Benz,E-Class,Luxury,Battery Replacement,14000
+JC0381,157000,7,Skoda,Kodiaq,Premium,Engine Diagnostics,8100
+JC0382,67500,4,BMW,5 Series,Luxury,Clutch Service,14300
+JC0383,25000,1,Tata,Punch,Budget,Major Service,10100
+JC0384,13500,14,Tata,Altroz,Budget,Clutch Service,10500
+JC0385,60500,12,Mercedes-Benz,E-Class,Luxury,Major Service,16750
+JC0386,100000,9,Honda,Amaze,Mid-range,Full Vehicle Inspection,4750
+JC0387,10000,16,Kia,Seltos,Mid-range,Wheel Alignment & Balancing,5700
+JC0388,53000,5,Maruti Suzuki,Dzire,Budget,Major Service,9500
+JC0389,159500,15,Hyundai,Alcazar,Budget,Clutch Service,12850
+JC0390,162000,9,Tata,Safari,Budget,AC Service,8450
+JC0391,154500,3,BMW,5 Series,Luxury,Clutch Service,15450
+JC0392,28000,3,Maruti Suzuki,Swift,Budget,Engine Diagnostics,3850
+JC0393,70500,15,Mercedes-Benz,GLE,Luxury,Major Service,17000
+JC0394,7000,16,Kia,Carnival,Mid-range,Brake Inspection & Repair,9200
+JC0395,42500,16,Honda,Elevate,Mid-range,Regular / General Service,7450
+JC0396,82000,15,Kia,Sonet,Mid-range,Coolant Replacement,6400
+JC0397,127500,9,Volkswagen,Tiguan,Premium,Brake Inspection & Repair,10250
+JC0398,27000,3,Maruti Suzuki,Baleno,Budget,Major Service,8800
+JC0399,179500,2,Tata,Tiago,Budget,Oil Change,4100
+JC0400,154500,7,Mercedes-Benz,GLA,Luxury,Battery Replacement,14200
+JC0401,129000,7,Skoda,Kushaq,Premium,Tyre Replacement,12050
+JC0402,103500,1,Tata,Altroz,Budget,Major Service,10150
+JC0403,102500,2,Maruti Suzuki,Brezza,Budget,Brake Inspection & Repair,7450
+JC0404,73000,11,Mercedes-Benz,GLC,Luxury,Suspension Repair,14500
+JC0405,136500,2,Mercedes-Benz,C-Class,Luxury,Regular / General Service,9500
+JC0406,24000,14,Toyota,Urban Cruiser Taisor,Mid-range,Major Service,12200
+JC0407,48000,2,Skoda,Kodiaq,Premium,Oil Change,4050
+JC0408,157000,14,Volkswagen,Virtus,Premium,Oil Change,8250
+JC0409,71500,8,BMW,3 Series,Luxury,Major Service,15400
+JC0410,112000,13,Mercedes-Benz,A-Class,Luxury,Regular / General Service,10950
+JC0411,17000,10,Mercedes-Benz,C-Class,Luxury,Regular / General Service,10000
+JC0412,34000,9,Mahindra,Thar,Premium,Regular / General Service,7650
+JC0413,179000,10,Maruti Suzuki,Wagon R,Budget,Battery Replacement,10350
+JC0414,114000,1,Hyundai,i10 Nios,Budget,Clutch Service,10200
+JC0415,86000,16,Volkswagen,Tiguan,Premium,Major Service,14500
+JC0416,88500,13,Mahindra,XUV700,Premium,Regular / General Service,8350
+JC0417,136500,9,Mahindra,XUV 3XO,Premium,Coolant Replacement,7200
+JC0418,72500,12,BMW,X5,Luxury,Major Service,16200
+JC0419,79000,4,Toyota,Camry,Mid-range,Brake Inspection & Repair,8250
+JC0420,11500,8,Toyota,Hyryder,Mid-range,Brake Inspection & Repair,7900
+JC0421,166000,4,Hyundai,Venue,Budget,Wheel Alignment & Balancing,5500
+JC0422,115500,1,Tata,Tigor,Budget,Oil Change,3100
+JC0423,64000,7,Kia,Carens,Mid-range,Regular / General Service,6550
+JC0424,17500,10,Hyundai,i20,Budget,AC Service,6350
+JC0425,84000,8,Mercedes-Benz,A-Class,Luxury,Battery Replacement,12900
+JC0426,137000,7,Hyundai,i10 Nios,Budget,Suspension Repair,9050
+JC0427,177500,3,Kia,Carnival,Mid-range,Engine Diagnostics,6800
+JC0428,87000,4,Mercedes-Benz,C-Class,Luxury,Regular / General Service,9300
+JC0429,103500,1,Maruti Suzuki,Dzire,Budget,Engine Diagnostics,4000
+JC0430,28500,11,Honda,Amaze,Mid-range,Oil Change,4800
+JC0431,10500,12,Skoda,Superb,Premium,Major Service,13200
+JC0432,122500,6,Mercedes-Benz,C-Class,Luxury,Oil Change,9250
+JC0433,139000,14,BMW,5 Series,Luxury,Oil Change,11100
+JC0434,14000,15,Volkswagen,Virtus,Premium,Battery Replacement,11050
+JC0435,123000,3,Volkswagen,Virtus,Premium,Tyre Replacement,11650
+JC0436,141000,4,Volkswagen,Virtus,Premium,Wheel Alignment & Balancing,5550
+JC0437,126000,13,Mercedes-Benz,E-Class,Luxury,Engine Diagnostics,11450
+JC0438,100000,7,Skoda,Slavia,Premium,Regular / General Service,8050
+JC0439,33000,15,Maruti Suzuki,Fronx,Budget,Transmission Service,10550
+JC0440,170500,14,Toyota,Glanza,Mid-range,Clutch Service,13250
+JC0441,169000,2,Hyundai,Creta,Budget,Battery Replacement,7700
+JC0442,124500,8,Tata,Tigor,Budget,Clutch Service,12100
+JC0443,40500,14,Skoda,Superb,Premium,Clutch Service,13800
+JC0444,41000,12,BMW,X3,Luxury,Battery Replacement,13000
+JC0445,65000,10,Toyota,Fortuner,Mid-range,Brake Inspection & Repair,9000
+JC0446,50500,5,Skoda,Slavia,Premium,Transmission Service,9800
+JC0447,95000,4,Honda,Amaze,Mid-range,Regular / General Service,6050
+JC0448,111500,13,Volkswagen,Taigun,Premium,Oil Change,6850
+JC0449,111500,4,Kia,Sonet,Mid-range,Engine Diagnostics,6050
+JC0450,170500,11,Skoda,Slavia,Premium,Coolant Replacement,7700
+JC0451,40000,12,Kia,Carens,Mid-range,Clutch Service,12500
+JC0452,138000,8,Mahindra,Bolero,Premium,Regular / General Service,8150
+JC0453,156000,15,Kia,Sonet,Mid-range,Coolant Replacement,6750
+JC0454,80000,14,Honda,City,Mid-range,Tyre Replacement,12250
+JC0455,11000,10,Kia,Sonet,Mid-range,Engine Diagnostics,4750
+JC0456,5000,15,Maruti Suzuki,Ertiga,Budget,Regular / General Service,6500
+JC0457,23000,16,Tata,Punch,Budget,Wheel Alignment & Balancing,4950
+JC0458,41000,2,Volkswagen,Taigun,Premium,Full Vehicle Inspection,4200
+JC0459,129500,11,Maruti Suzuki,Dzire,Budget,Major Service,11850
+JC0460,25000,4,Mercedes-Benz,GLC,Luxury,Regular / General Service,8150
+JC0461,60000,6,Skoda,Kushaq,Premium,Tyre Replacement,11750
+JC0462,15000,7,Toyota,Hyryder,Mid-range,AC Service,6800
+JC0463,113000,12,Honda,Elevate,Mid-range,AC Service,9350
+JC0464,73500,1,Mahindra,Bolero,Premium,Clutch Service,11250
+JC0465,178000,4,Toyota,Innova Hycross,Mid-range,Oil Change,5400
+JC0466,162000,12,Honda,Elevate,Mid-range,Regular / General Service,8100
+JC0467,92500,7,Honda,City,Mid-range,Engine Diagnostics,5700
+JC0468,116000,13,Tata,Nexon,Budget,Oil Change,5400
+JC0469,11500,9,BMW,X3,Luxury,Suspension Repair,13150
+JC0470,99000,11,Mahindra,XUV 3XO,Premium,Suspension Repair,11950
+JC0471,94500,6,Mahindra,XUV 3XO,Premium,Full Vehicle Inspection,5700
+JC0472,47500,12,Mahindra,Thar,Premium,Battery Replacement,11150
+JC0473,118000,8,Volkswagen,Tiguan,Premium,Oil Change,6850
+JC0474,78000,5,Maruti Suzuki,Swift,Budget,Brake Inspection & Repair,6850
+JC0475,179500,15,BMW,5 Series,Luxury,Regular / General Service,12650
+JC0476,23000,7,BMW,5 Series,Luxury,Regular / General Service,10450
+JC0477,154000,1,Honda,Amaze,Mid-range,Engine Diagnostics,5150
+JC0478,120000,6,Skoda,Slavia,Premium,Brake Inspection & Repair,9600
+JC0479,12000,4,Kia,Sonet,Mid-range,Transmission Service,8100
+JC0480,45000,12,Mahindra,Thar,Premium,AC Service,8750
+JC0481,17000,1,Honda,Elevate,Mid-range,Major Service,10600
+JC0482,163500,6,Kia,Sonet,Mid-range,Regular / General Service,6700
+JC0483,179500,13,Honda,Elevate,Mid-range,AC Service,9800
+JC0484,122000,6,Mercedes-Benz,E-Class,Luxury,Suspension Repair,13700
+JC0485,61000,12,Skoda,Slavia,Premium,Tyre Replacement,12150
+JC0486,46500,13,Volkswagen,Polo,Premium,Suspension Repair,11150
+JC0487,177500,3,Tata,Safari,Budget,Suspension Repair,9300
+JC0488,114500,14,BMW,3 Series,Luxury,Engine Diagnostics,11050
+JC0489,71000,9,Skoda,Superb,Premium,Engine Diagnostics,6600
+JC0490,26500,14,Maruti Suzuki,Ertiga,Budget,Brake Inspection & Repair,8800
+JC0491,171000,1,Skoda,Slavia,Premium,AC Service,8350
+JC0492,98000,9,BMW,5 Series,Luxury,Wheel Alignment & Balancing,9050
+JC0493,8000,2,Volkswagen,Taigun,Premium,Oil Change,4000
+JC0494,170500,13,Kia,Carens,Mid-range,Clutch Service,13400
+JC0495,51500,1,Honda,Elevate,Mid-range,Transmission Service,8600
+JC0496,64000,4,Mahindra,Thar,Premium,Regular / General Service,6550
+JC0497,117500,13,Mercedes-Benz,C-Class,Luxury,AC Service,11900
+JC0498,36000,1,Skoda,Slavia,Premium,Transmission Service,9150
+JC0499,71000,15,Mercedes-Benz,GLA,Luxury,Major Service,16350
+JC0500,99000,10,Toyota,Innova Hycross,Mid-range,Coolant Replacement,5600
+JC0501,166000,8,Honda,City,Mid-range,Clutch Service,12550
+JC0502,42500,16,BMW,X5,Luxury,Regular / General Service,10900
+JC0503,111000,4,Hyundai,Aura,Budget,Regular / General Service,6100
+JC0504,60000,5,Toyota,Camry,Mid-range,Oil Change,4000
+JC0505,166000,9,Tata,Curvv,Budget,Tyre Replacement,11500
+JC0506,15000,13,Mercedes-Benz,GLA,Luxury,Coolant Replacement,9350
+JC0507,130000,1,Volkswagen,Tiguan,Premium,Tyre Replacement,11200
+JC0508,172000,2,Hyundai,i20,Budget,Engine Diagnostics,4850
+JC0509,72000,16,Maruti Suzuki,Swift,Budget,Full Vehicle Inspection,4900
+JC0510,159500,6,Skoda,Superb,Premium,Regular / General Service,8200
+JC0511,129000,11,BMW,5 Series,Luxury,Oil Change,9950
+JC0512,178000,3,Hyundai,i10 Nios,Budget,Tyre Replacement,9950
+JC0513,110000,7,Mercedes-Benz,GLC,Luxury,Brake Inspection & Repair,12250
+JC0514,94500,5,Skoda,Kodiaq,Premium,Major Service,12550
+JC0515,68500,1,Mercedes-Benz,E-Class,Luxury,Regular / General Service,9700
+JC0516,86500,9,Tata,Altroz,Budget,Major Service,11750
+JC0517,47000,11,Volkswagen,Virtus,Premium,Engine Diagnostics,6600
+JC0518,117000,14,Kia,Carnival,Mid-range,Transmission Service,11800
+JC0519,56500,2,Mercedes-Benz,A-Class,Luxury,Regular / General Service,9450
+JC0520,112500,16,Volkswagen,Virtus,Premium,Regular / General Service,9800
+JC0521,122500,9,Maruti Suzuki,Alto K10,Budget,Clutch Service,12150
+JC0522,84500,16,Kia,Sonet,Mid-range,Regular / General Service,7650
+JC0523,151000,10,Mercedes-Benz,GLE,Luxury,Oil Change,8900
+JC0524,138500,5,Honda,City,Mid-range,Clutch Service,11850
+JC0525,166500,2,Tata,Harrier,Budget,Regular / General Service,5900
+JC0526,146000,13,Maruti Suzuki,Fronx,Budget,Suspension Repair,10750
+JC0527,45500,1,Kia,Seltos,Mid-range,Brake Inspection & Repair,6950
+JC0528,52000,5,Honda,City,Mid-range,Regular / General Service,5750
+JC0529,85000,4,Mercedes-Benz,E-Class,Luxury,Regular / General Service,9700
+JC0530,175500,11,Kia,Carnival,Mid-range,Regular / General Service,8950
+JC0531,117000,2,BMW,X5,Luxury,Clutch Service,15150
+JC0532,117500,7,Kia,Carnival,Mid-range,Full Vehicle Inspection,6000
+JC0533,172000,1,Honda,Amaze,Mid-range,Full Vehicle Inspection,4300
+JC0534,28000,14,Volkswagen,Tiguan,Premium,Battery Replacement,11100
+JC0535,62000,3,BMW,X1,Luxury,Regular / General Service,8650
+JC0536,72000,10,Volkswagen,Tiguan,Premium,Regular / General Service,8000
+JC0537,179000,10,Honda,City,Mid-range,AC Service,9100
+JC0538,43000,6,Maruti Suzuki,Fronx,Budget,Brake Inspection & Repair,7550
+JC0539,41000,16,Mahindra,Thar,Premium,Oil Change,7250
+JC0540,62500,15,Mahindra,XUV 3XO,Premium,Brake Inspection & Repair,10350
+JC0541,107000,4,Hyundai,Creta,Budget,Oil Change,3700
+JC0542,75000,9,Maruti Suzuki,Brezza,Budget,AC Service,6700
+JC0543,42000,5,Toyota,Urban Cruiser Taisor,Mid-range,Regular / General Service,6000
+JC0544,141500,12,Volkswagen,Taigun,Premium,Battery Replacement,12100
+JC0545,78500,2,Volkswagen,Virtus,Premium,Oil Change,5050
+JC0546,116000,14,Honda,Amaze,Mid-range,Brake Inspection & Repair,9350
+JC0547,159000,16,Kia,Carens,Mid-range,Brake Inspection & Repair,11550
+JC0548,98000,2,Mercedes-Benz,A-Class,Luxury,Brake Inspection & Repair,11400
+JC0549,142500,2,Honda,City,Mid-range,Brake Inspection & Repair,8050
+JC0550,43000,11,Kia,Carnival,Mid-range,Wheel Alignment & Balancing,4800
