@@ -14,17 +14,14 @@ import streamlit as st
 
 ROOT = Path(__file__).resolve().parent
 
-# Find model file
 MODEL_PATH = ROOT / "garage_cost_pipeline.joblib"
 if not MODEL_PATH.exists():
     MODEL_PATH = ROOT / "models" / "garage_cost_pipeline.joblib"
 
-# Find dataset file
 DATA_PATH = ROOT / "garage_service_jobs.csv"
 if not DATA_PATH.exists():
     DATA_PATH = ROOT / "data" / "garage_service_jobs.csv"
 
-# Find metadata file
 META_PATH = ROOT / "metadata.json"
 if not META_PATH.exists():
     META_PATH = ROOT / "models" / "metadata.json"
@@ -162,6 +159,23 @@ with left:
         step=1000
     )
 
+    # HIGH MILEAGE WARNING
+
+    if kilometres >= 150000:
+
+        st.warning(
+            "⚠️ High mileage detected! Your vehicle has driven "
+            "a considerable distance. Actual servicing costs may "
+            "be higher depending on vehicle condition and repairs."
+        )
+
+    elif kilometres >= 100000:
+
+        st.info(
+            "ℹ️ Your vehicle has high mileage. Consider checking "
+            "the condition of important vehicle components."
+        )
+
     vehicle_age = st.number_input(
         "Vehicle age (years)",
         min_value=0,
@@ -169,6 +183,8 @@ with left:
         value=4,
         step=1
     )
+
+    # ESTIMATE BUTTON
 
     estimate_clicked = st.button(
         "Estimate service bill",
@@ -208,9 +224,13 @@ with right:
 
             st.success("Your estimate is ready.")
 
-            st.write(f"**Vehicle:** {selected_brand} {selected_model}")
+            st.write(
+                f"**Vehicle:** {selected_brand} {selected_model}"
+            )
 
-            st.write(f"**Service:** {selected_service}")
+            st.write(
+                f"**Service:** {selected_service}"
+            )
 
             st.caption(
                 "This is an approximate model prediction, "
@@ -218,6 +238,7 @@ with right:
             )
 
         except Exception as error:
+
             st.error("Unable to generate the prediction.")
             st.exception(error)
 
